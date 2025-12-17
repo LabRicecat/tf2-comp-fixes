@@ -37,6 +37,7 @@ these servers. It changes cvars in bulk according to the following:
 | sm_remove_halloween_souls                | 1   | 1     | 0    |  0   | 1     | 1   | 1   |
 | sm_remove_pipe_spin                      | 1   | 0     | 0    |  0   | 0     | 0   | 0   |
 | sm_rest_in_peace_rick_may                | 128 | 128   | 0    |  0   | 0     | 255 | 128 |
+| sm_non_random_spawn_points               | 1   | 1     | 0    |  0   | 0     | 0   | 0   |
 |                                          |     |       |      |      |       |     |     |
 | sm_grounded_rj_resistance                | 1   | 0     | 0    |  0   | 0     | 0   | 0   |
 | sm_gunboats_always_apply                 | 1   | 0     | 0    |  0   | 1     | 0   | 0   |

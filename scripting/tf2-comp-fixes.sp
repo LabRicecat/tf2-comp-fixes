@@ -36,6 +36,7 @@
 #include "tf2-comp-fixes/solid-buildings.sp"
 #include "tf2-comp-fixes/tournament-end-ignores-whitelist.sp"
 #include "tf2-comp-fixes/winger-jump-bonus-when-fully-deployed.sp"
+#include "tf2-comp-fixes/non-random-spawn-points.sp"
 
 #define PLUGIN_VERSION "1.16.19"
 
@@ -104,6 +105,7 @@ void OnPluginStart() {
     SolidBuildings_Setup();
     TournamentEndIgnoresWhitelist_Setup(game_config);
     WingerJumpBonusWhenFullyDeployed_Setup(game_config);
+    NonRandomSpawnPoints_Setup(game_config);
 
     delete game_config;
 
@@ -168,6 +170,7 @@ Action Command_Cf(int client, int args) {
         ReplyDiffConVar(client, "sm_remove_pipe_spin");
         ReplyDiffConVar(client, "sm_rest_in_peace_rick_may");
         ReplyDiffConVar(client, "sm_tournament_end_ignores_whitelist");
+        ReplyDiffConVar(client, "sm_non_random_spawn_points");
 
         ReplyToCommand(client, "--- Balance changes");
         ReplyDiffConVar(client, "sm_grounded_rj_resistance");
@@ -248,6 +251,9 @@ Action Command_Cf(int client, int args) {
 
     FindConVar("sm_rest_in_peace_rick_may")
         .SetInt(all || fixes || rgl ? 128 : ozf ? 255 : 0);
+
+    FindConVar("sm_non_random_spawn_points")
+        .SetBool(all || fixes);
 
     ///
 

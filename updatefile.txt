@@ -36,5 +36,6 @@
 		"Source" "Path_SM/scripting/tf2-comp-fixes/solid-buildings.sp"
 		"Source" "Path_SM/scripting/tf2-comp-fixes/tournament-end-ignores-whitelist.sp"
 		"Source" "Path_SM/scripting/tf2-comp-fixes/winger-jump-bonus-when-fully-deployed.sp"
+		"Source" "Path_SM/scripting/tf2-comp-fixes/non-random-spawn-points.sp"
 	}
 }
